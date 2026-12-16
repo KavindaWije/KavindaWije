@@ -1,30 +1,51 @@
+<div align="center">
+
 # Kavinda Wijesinghe
 
-**Co-founder of [LayerNine Technologies](https://layernine.layerninetech.workers.dev/)** · Undergraduate at SLIIT
+[![Software Developer and Co-founder of LayerNine Technologies](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=D4A23C&center=true&vCenter=true&width=600&lines=Software+Developer;Co-founder+of+LayerNine+Technologies;Web%2C+Mobile+and+AI+Solutions)](https://layernine.layerninetech.workers.dev/)
 
-I build software for businesses: websites, web and mobile applications, business systems and AI chatbots.
+**Software Developer** · **Co-founder of [LayerNine Technologies](https://layernine.layerninetech.workers.dev/)**
 
-🌐 **[layernine.layerninetech.workers.dev](https://layernine.layerninetech.workers.dev/)**
+[![Website](https://img.shields.io/badge/Website-LayerNine-101827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://layernine.layerninetech.workers.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kavinda-wijesinghe-13b428207)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kavindawijesinghe02@gmail.com)
 
-## Products at LayerNine
+![Profile views](https://komarev.com/ghpvc/?username=KavindaWije&label=Profile%20views&color=0e75b6&style=flat)
 
-- **[Nyla](https://layernine.layerninetech.workers.dev/products/nyla)**: an AI chatbot that answers customer questions on your website
-- **[LayerNine Docs](https://layernine-docs.layerninetech.workers.dev)**: convert, merge and summarise documents
+</div>
 
-## Selected projects
+## What I do
 
-- **[BuildHope AI](https://github.com/KavindaWije/buildhope-ai)**: AI-powered affordable housing design assistant
-- **[Natural Disaster System](https://github.com/KavindaWije/MERN-STACK-Natural-Disaster-System)**: real-time disaster updates, alerts and maps (MERN)
-- **[Music Class Management](https://github.com/KavindaWije/MERN--STACK-Music-class-Management-System)**: students, instructors and schedules (MERN)
-- **[E-Commerce Website](https://github.com/KavindaWije/E-Commerce-Website-with-Admin-Panel)**: online store with an admin panel (PHP, MySQL)
+| 🌐 Web | 📱 Mobile | 🧾 Business systems | 🤖 AI |
+|:---:|:---:|:---:|:---:|
+| Business websites and web apps | Android, iOS and React Native apps | POS and ERP systems | Chatbots and AI-powered platforms |
 
 ## Tech stack
 
-**Languages:** JavaScript, Python, Java, PHP, C, C++, Swift  
-**Web and mobile:** React, React Native, Node.js, Spring, HTML, CSS, Bootstrap, Android  
-**Databases:** MongoDB, MySQL, SQL Server  
-**Tools:** Linux, Postman, Unity, Vagrant  
+<div align="center">
 
-## Contact
+![Languages, frameworks, databases and tools](https://skillicons.dev/icons?i=js,python,java,php,c,cpp,swift,react,nodejs,spring,html,css,bootstrap,androidstudio,mongodb,mysql,linux,postman,unity&perline=10)
 
-[LinkedIn](https://www.linkedin.com/in/kavinda-wijesinghe-13b428207) · [Email](mailto:kavindawijesinghe02@gmail.com)
+</div>
+
+## Selected projects
+
+| Project | What it does |
+|---|---|
+| [BuildHope AI](https://github.com/KavindaWije/buildhope-ai) | AI-powered affordable housing design assistant |
+| [Natural Disaster System](https://github.com/KavindaWije/MERN-STACK-Natural-Disaster-System) | Real-time disaster updates, alerts and maps (MERN) |
+| [Music Class Management](https://github.com/KavindaWije/MERN--STACK-Music-class-Management-System) | Students, instructors and schedules (MERN) |
+| [E-Commerce Website](https://github.com/KavindaWije/E-Commerce-Website-with-Admin-Panel) | Online store with an admin panel (PHP, MySQL) |
+
+## GitHub activity
+
+<div align="center">
+
+![GitHub streak](https://streak-stats.demolab.com?user=KavindaWije&theme=tokyonight&hide_border=true)
+
+
+</div>
+
+## Work with me
+
+Have a project in mind? [Tell us about it on the LayerNine website](https://layernine.layerninetech.workers.dev/#project).
