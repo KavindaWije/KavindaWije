@@ -23,11 +23,37 @@
 
 ## Tech stack
 
-<div align="center">
+**Languages**
 
-![Languages, frameworks, databases and tools](https://skillicons.dev/icons?i=js,python,java,php,c,cpp,swift,react,nodejs,spring,html,css,bootstrap,androidstudio,mongodb,mysql,linux,postman,unity&perline=10)
+![Languages](https://skillicons.dev/icons?i=js,ts,python,java,php,dart,c,cpp,swift&perline=12)
 
-</div>
+**Web and mobile**
+
+![Web and mobile](https://skillicons.dev/icons?i=react,nextjs,flutter,html,css,tailwind,bootstrap,vite,androidstudio&perline=12)
+
+React Native · React Router
+
+**Backend and APIs**
+
+![Backend and APIs](https://skillicons.dev/icons?i=nodejs,express,spring,fastapi,maven&perline=12)
+
+REST APIs
+
+**Databases**
+
+![Databases](https://skillicons.dev/icons?i=mysql,mongodb,postgres,sqlite&perline=12)
+
+SQL Server · SAP HANA · Cloudflare D1 · Drizzle ORM
+
+**Cloud and tools**
+
+![Cloud and tools](https://skillicons.dev/icons?i=cloudflare,workers,vercel,git,github,linux,figma,postman,vscode,vagrant,unity&perline=12)
+
+Phaser · GTK
+
+**Testing**
+
+Functional and UI testing · Regression testing · Cross-device debugging
 
 ## Selected projects
 
