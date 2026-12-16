@@ -6,6 +6,7 @@
 
 **Software Developer** · **Co-founder of [LayerNine Technologies](https://layernine.layerninetech.workers.dev/)**
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Kavinda-14B8A6?style=for-the-badge&logo=vercel&logoColor=white)](https://kavinda-wijesinghe.vercel.app/)
 [![Website](https://img.shields.io/badge/Website-LayerNine-101827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://layernine.layerninetech.workers.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kavinda-wijesinghe-13b428207)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kavindawijesinghe02@gmail.com)
