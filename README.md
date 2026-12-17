@@ -1,8 +1,8 @@
 <div align="center">
 
-# Kavinda Wijesinghe
+# Hi, I'm Kavinda Wijesinghe 👋
 
-[![Software Developer and Co-founder of LayerNine Technologies](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=D4A23C&center=true&vCenter=true&width=600&lines=Software+Developer;Co-founder+of+LayerNine+Technologies;Web%2C+Mobile+and+AI+Solutions)](https://layernine.layerninetech.workers.dev/)
+[![Software Developer and Co-founder of LayerNine Technologies](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=D4A23C&center=true&vCenter=true&width=600&lines=Software+Developer;Co-founder+of+LayerNine+Technologies;Web%2C+Mobile+and+AI+Solutions;I+build+AI-powered+products)](https://layernine.layerninetech.workers.dev/)
 
 **Software Developer** · **Co-founder of [LayerNine Technologies](https://layernine.layerninetech.workers.dev/)**
 
@@ -15,13 +15,143 @@
 
 </div>
 
+## 🙋 About me
+
+- 🚀 Co-founder of **LayerNine Technologies**, where I build websites, business systems and AI products for clients.
+- 🤖 I enjoy turning AI into useful tools: chatbots, photo recognition and smart assistants.
+- 🍳 Latest project: **[CookLens](https://cooklens-six.vercel.app)**, an AI recipe and calorie app built with Next.js and Google Gemini.
+- 🛠️ I work across the whole stack: frontend, backend, databases, cloud hosting and testing.
+- 💬 Ask me about **React, Next.js, Flutter, Node.js and AI API integration**.
+- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/kavinda-wijesinghe-13b428207) or by [email](mailto:kavindawijesinghe02@gmail.com).
+
 ## What I do
 
 | 🌐 Web | 📱 Mobile | 🧾 Business systems | 🤖 AI |
 |:---:|:---:|:---:|:---:|
 | Business websites and web apps | Android, iOS and React Native apps | POS and ERP systems | Chatbots and AI-powered platforms |
 
-## Tech stack
+## ⭐ Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://cooklens-six.vercel.app"><img src="https://kavinda-wijesinghe.vercel.app/images/cooklens.png" alt="CookLens" width="100%"></a>
+
+### 🍳 CookLens
+`Next.js` `TypeScript` `Gemini AI` `Turso` `Vercel`
+
+AI recipe app: type your ingredients or snap a photo, and get recipes in seconds with calories and macros from USDA data.
+
+- 📸 Photo detection with Gemini vision, even for spices
+- ⚡ Recipes stream in one by one
+- 🔥 Edit grams and calories update instantly
+- 🔐 Google sign-in (OAuth 2.0 with PKCE) and saved recipes
+
+**[▶ Live demo](https://cooklens-six.vercel.app)**
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://layernine.layerninetech.workers.dev/products/nyla/demo"><img src="https://kavinda-wijesinghe.vercel.app/images/nyla.png" alt="Nyla AI Chatbot" width="100%"></a>
+
+### 💬 Nyla AI Chatbot
+`JavaScript` `Cloudflare Workers` `AI`
+
+A white-label chat assistant for business websites, built at LayerNine.
+
+- 📚 Answers only from each business's own information
+- 🎨 Name, tone and colours set per customer
+- 🔌 Added to any website with one line of code
+- ☁️ Runs on Cloudflare Workers with model fallback
+
+**[▶ Live demo](https://layernine.layerninetech.workers.dev/products/nyla/demo)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://kavinda-wijesinghe.vercel.app/#ninepos"><img src="https://kavinda-wijesinghe.vercel.app/images/ninepos.png" alt="NinePOS" width="100%"></a>
+
+### 🧾 NinePOS
+`React` `TypeScript` `Vite`
+
+A point of sale system that can be customised for each business, built at LayerNine.
+
+- 🛒 Barcode or search, discounts, held bills and receipts
+- 📦 Stock, purchasing, customers, day end and reports
+- 📴 Keeps selling offline
+- 🎨 Business type, features and brand colour can be changed
+
+**[▶ See it in my portfolio](https://kavinda-wijesinghe.vercel.app/#ninepos)**
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://kavinda-wijesinghe.vercel.app/#docs"><img src="https://kavinda-wijesinghe.vercel.app/images/docs.png" alt="LayerNine Docs" width="100%"></a>
+
+### 📄 LayerNine Docs
+`JavaScript` `Cloudflare Workers` `AI`
+
+Convert, merge and understand documents. Conversions run in the browser, so files are never uploaded.
+
+- 🔄 PDF, Word, text, Markdown, HTML and images
+- ✂️ Merge PDFs and extract pages
+- 🤖 AI summaries, translation and questions about a document
+- 🔒 Only the document text is sent to the AI
+
+**[▶ See it in my portfolio](https://kavinda-wijesinghe.vercel.app/#docs)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://layernine.layerninetech.workers.dev/"><img src="https://kavinda-wijesinghe.vercel.app/images/layernine.webp" alt="LayerNine website" width="100%"></a>
+
+### 🌐 LayerNine Website & Admin Dashboard
+`React` `TypeScript` `Cloudflare D1` `Drizzle ORM`
+
+A company website where clients describe their projects, with an admin dashboard for the team.
+
+- 📝 Guided form for requirements, timelines and budgets
+- 📥 Admin inbox with project briefs as Word documents
+- 🗄️ Enquiries stored in D1 and linked to customers by email
+
+**[▶ Visit the website](https://layernine.layerninetech.workers.dev/)**
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/KavindaWije/buildhope-ai"><img src="https://kavinda-wijesinghe.vercel.app/images/buildhope.png" alt="BuildHope AI" width="100%"></a>
+
+### 🏠 BuildHope AI
+`React` `FastAPI` `PostgreSQL`
+
+Helps people plan affordable homes from their plot size, budget and rooms.
+
+- 📐 Enter plot dimensions, budget, rooms and style
+- 🗺️ Get a preliminary single-storey floor plan layout
+- 💾 Projects saved with FastAPI and PostgreSQL
+
+**[▶ View source](https://github.com/KavindaWije/buildhope-ai)**
+
+</td>
+</tr>
+</table>
+
+## 📂 More projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [Natural Disaster System](https://github.com/KavindaWije/MERN-STACK-Natural-Disaster-System) | Real-time disaster updates, alerts and interactive maps | MERN |
+| [Music Class Management](https://github.com/KavindaWije/MERN--STACK-Music-class-Management-System) | Manages students, instructors, schedules and materials | MERN |
+| [E-Commerce Website](https://github.com/KavindaWije/E-Commerce-Website-with-Admin-Panel) | Online store with an admin panel for products, orders and users | PHP, MySQL |
+| [Shark Survival: Banana Rescue](https://github.com/KavindaWije/Shark-Survival-Banana-Rescue) | Browser game with a puzzle API, login and a leaderboard | JavaScript |
+| [Student Management System](https://github.com/KavindaWije/Student-Management-System) | Student enrolment, progress and communication | HTML, CSS, JavaScript |
+
+## 🧰 Tech stack
 
 **Languages**
 
@@ -37,13 +167,19 @@ React Native · React Router
 
 ![Backend and APIs](https://skillicons.dev/icons?i=nodejs,express,spring,fastapi,maven&perline=12)
 
-REST APIs
+REST APIs · OAuth 2.0
+
+**AI**
+
+![AI](https://skillicons.dev/icons?i=gemini&perline=12)
+
+Google Gemini API · LLM API integration · AI chatbots · Image recognition
 
 **Databases**
 
 ![Databases](https://skillicons.dev/icons?i=mysql,mongodb,postgres,sqlite&perline=12)
 
-SQL Server · SAP HANA · Cloudflare D1 · Drizzle ORM
+SQL Server · SAP HANA · Turso (libSQL) · Cloudflare D1 · Drizzle ORM
 
 **Cloud and tools**
 
@@ -55,24 +191,17 @@ Phaser · GTK
 
 Functional and UI testing · Regression testing · Cross-device debugging
 
-## Selected projects
-
-| Project | What it does |
-|---|---|
-| [BuildHope AI](https://github.com/KavindaWije/buildhope-ai) | AI-powered affordable housing design assistant |
-| [Natural Disaster System](https://github.com/KavindaWije/MERN-STACK-Natural-Disaster-System) | Real-time disaster updates, alerts and maps (MERN) |
-| [Music Class Management](https://github.com/KavindaWije/MERN--STACK-Music-class-Management-System) | Students, instructors and schedules (MERN) |
-| [E-Commerce Website](https://github.com/KavindaWije/E-Commerce-Website-with-Admin-Panel) | Online store with an admin panel (PHP, MySQL) |
-
-## GitHub activity
+## 📊 GitHub activity
 
 <div align="center">
 
-![GitHub streak](https://streak-stats.demolab.com?user=KavindaWije&theme=tokyonight&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api?username=KavindaWije&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true" alt="GitHub stats" height="165">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KavindaWije&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165">
 
+![GitHub streak](https://streak-stats.demolab.com?user=KavindaWije&theme=tokyonight&hide_border=true)
 
 </div>
 
-## Work with me
+## 🤝 Work with me
 
 Have a project in mind? [Tell us about it on the LayerNine website](https://layernine.layerninetech.workers.dev/#project).
