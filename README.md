@@ -19,7 +19,7 @@
 
 - 🚀 Co-founder of **LayerNine Technologies**, where I build websites, business systems and AI products for clients.
 - 🤖 I enjoy turning AI into useful tools: chatbots, photo recognition and smart assistants.
-- 🍳 Latest project: **[CookLens](https://cooklens-six.vercel.app)**, an AI recipe and calorie app built with Next.js and Google Gemini.
+- 🧭 Latest project: **[Roamora](https://roamora-two.vercel.app)**, an AI travel companion built with Next.js, Google Gemini and Supabase.
 - 🛠️ I work across the whole stack: frontend, backend, databases, cloud hosting and testing.
 - 💬 Ask me about **React, Next.js, Flutter, Node.js and AI API integration**.
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/kavinda-wijesinghe-13b428207) or by [email](mailto:kavindawijesinghe02@gmail.com).
@@ -34,6 +34,23 @@
 
 <table>
 <tr>
+<td width="50%" valign="top">
+
+<a href="https://roamora-two.vercel.app"><img src="https://kavinda-wijesinghe.vercel.app/images/roamora.png" alt="Roamora" width="100%"></a>
+
+### 🧭 Roamora
+`Next.js` `TypeScript` `Gemini AI` `Supabase` `Vercel`
+
+AI travel companion: pick a destination and dates, and get a day-by-day plan with local food for every meal, festivals and hidden gems.
+
+- 🎉 Festivals and holidays for the town you visit, from Notting Hill Carnival to Vesak
+- 🍽️ Breakfast, lunch and dinner at real local places, never invented ones
+- 📷 Sign and menu scanner, plus a fast streaming AI chat
+- 🔐 Email sign-in and saved places on any device
+
+**[▶ Live demo](https://roamora-two.vercel.app)**
+
+</td>
 <td width="50%" valign="top">
 
 <a href="https://cooklens-six.vercel.app"><img src="https://kavinda-wijesinghe.vercel.app/images/cooklens.png" alt="CookLens" width="100%"></a>
@@ -51,6 +68,8 @@ AI recipe app: type your ingredients or snap a photo, and get recipes in seconds
 **[▶ Live demo](https://cooklens-six.vercel.app)**
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://layernine.layerninetech.workers.dev/products/nyla/demo"><img src="https://kavinda-wijesinghe.vercel.app/images/nyla.png" alt="Nyla AI Chatbot" width="100%"></a>
@@ -68,8 +87,6 @@ A white-label chat assistant for business websites, built at LayerNine.
 **[▶ Live demo](https://layernine.layerninetech.workers.dev/products/nyla/demo)**
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://kavinda-wijesinghe.vercel.app/#ninepos"><img src="https://kavinda-wijesinghe.vercel.app/images/ninepos.png" alt="NinePOS" width="100%"></a>
@@ -87,6 +104,8 @@ A point of sale system that can be customised for each business, built at LayerN
 **[▶ See it in my portfolio](https://kavinda-wijesinghe.vercel.app/#ninepos)**
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://kavinda-wijesinghe.vercel.app/#docs"><img src="https://kavinda-wijesinghe.vercel.app/images/docs.png" alt="LayerNine Docs" width="100%"></a>
@@ -104,8 +123,6 @@ Convert, merge and understand documents. Conversions run in the browser, so file
 **[▶ See it in my portfolio](https://kavinda-wijesinghe.vercel.app/#docs)**
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://layernine.layerninetech.workers.dev/"><img src="https://kavinda-wijesinghe.vercel.app/images/layernine.webp" alt="LayerNine website" width="100%"></a>
@@ -122,6 +139,8 @@ A company website where clients describe their projects, with an admin dashboard
 **[▶ Visit the website](https://layernine.layerninetech.workers.dev/)**
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/KavindaWije/buildhope-ai"><img src="https://kavinda-wijesinghe.vercel.app/images/buildhope.png" alt="BuildHope AI" width="100%"></a>
@@ -138,6 +157,7 @@ Helps people plan affordable homes from their plot size, budget and rooms.
 **[▶ View source](https://github.com/KavindaWije/buildhope-ai)**
 
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
