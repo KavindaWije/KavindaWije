@@ -198,7 +198,7 @@ Functional and UI testing · Regression testing · Cross-device debugging
 <img src="https://github-readme-stats.vercel.app/api?username=KavindaWije&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true" alt="GitHub stats" height="165">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KavindaWije&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165">
 
-![GitHub streak](https://streak-stats.demolab.com?user=KavindaWije&theme=tokyonight&hide_border=true)
+![GitHub streak](https://streak-stats.demolab.com?user=KavindaWije&theme=tokyonight&hide_border=true&timezone=Asia/Colombo)
 
 </div>
 
