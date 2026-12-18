@@ -1,34 +1,43 @@
+<!-- Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d9488,50:4f46e5,100:a21caf&height=220&section=header&text=Kavinda%20Wijesinghe&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Software%20Developer%20%C2%B7%20Co-founder%20of%20LayerNine%20Technologies&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Kavinda Wijesinghe" />
+
 <div align="center">
 
-# Hi, I'm Kavinda Wijesinghe 👋
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=5EEAD4&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Kavinda+%F0%9F%91%8B;I+build+AI-powered+products;Web%2C+mobile+and+business+systems;Latest%3A+Roamora+%E2%80%94+an+AI+travel+guide+%E2%9C%88%EF%B8%8F)](https://kavinda-wijesinghe.vercel.app/)
 
-[![Software Developer and Co-founder of LayerNine Technologies](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=D4A23C&center=true&vCenter=true&width=600&lines=Software+Developer;Co-founder+of+LayerNine+Technologies;Web%2C+Mobile+and+AI+Solutions;I+build+AI-powered+products)](https://layernine.layerninetech.workers.dev/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-14B8A6?style=for-the-badge&logo=vercel&logoColor=white)](https://kavinda-wijesinghe.vercel.app/)
+[![LayerNine](https://img.shields.io/badge/LayerNine-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://layernine.layerninetech.workers.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kavinda-wijesinghe-13b428207)
+[![Email](https://img.shields.io/badge/Email-A21CAF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kavindawijesinghe02@gmail.com)
 
-**Software Developer** · **Co-founder of [LayerNine Technologies](https://layernine.layerninetech.workers.dev/)**
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Kavinda-14B8A6?style=for-the-badge&logo=vercel&logoColor=white)](https://kavinda-wijesinghe.vercel.app/)
-[![Website](https://img.shields.io/badge/Website-LayerNine-101827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://layernine.layerninetech.workers.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kavinda-wijesinghe-13b428207)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kavindawijesinghe02@gmail.com)
-
-![Profile views](https://komarev.com/ghpvc/?username=KavindaWije&label=Profile%20views&color=0e75b6&style=flat)
+![Profile views](https://komarev.com/ghpvc/?username=KavindaWije&label=Profile%20views&color=4f46e5&style=flat-square)
+![Followers](https://img.shields.io/github/followers/KavindaWije?label=Followers&style=flat-square&color=0d9488)
 
 </div>
 
 ## 🙋 About me
 
-- 🚀 Co-founder of **LayerNine Technologies**, where I build websites, business systems and AI products for clients.
-- 🤖 I enjoy turning AI into useful tools: chatbots, photo recognition and smart assistants.
-- 🧭 Latest project: **[Roamora](https://roamora-two.vercel.app)**, an AI travel companion built with Next.js, Google Gemini and Supabase.
-- 🛠️ I work across the whole stack: frontend, backend, databases, cloud hosting and testing.
-- 💬 Ask me about **React, Next.js, Flutter, Node.js and AI API integration**.
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/kavinda-wijesinghe-13b428207) or by [email](mailto:kavindawijesinghe02@gmail.com).
+```ts
+const kavinda = {
+  role:       "Software Developer & Co-founder @ LayerNine Technologies",
+  building:   "Websites, business systems and AI products for clients",
+  latest:     "Roamora — an AI travel guide (Next.js · Gemini · Supabase)",
+  loves:      ["Turning AI into useful tools", "Clean, fast UIs", "Shipping real products"],
+  askMeAbout: ["React", "Next.js", "Flutter", "Node.js", "AI API integration"],
+  workStyle:  "Full stack — frontend, backend, databases, cloud and testing",
+};
+```
 
-## What I do
+## 💼 What I do
 
-| 🌐 Web | 📱 Mobile | 🧾 Business systems | 🤖 AI |
-|:---:|:---:|:---:|:---:|
-| Business websites and web apps | Android, iOS and React Native apps | POS and ERP systems | Chatbots and AI-powered platforms |
+<table>
+<tr>
+<td align="center" width="25%"><h3>🌐</h3><b>Web</b><br><sub>Business websites and web apps</sub></td>
+<td align="center" width="25%"><h3>📱</h3><b>Mobile</b><br><sub>Android, iOS and React Native apps</sub></td>
+<td align="center" width="25%"><h3>🧾</h3><b>Business systems</b><br><sub>POS and ERP systems</sub></td>
+<td align="center" width="25%"><h3>🤖</h3><b>AI</b><br><sub>Chatbots and AI-powered platforms</sub></td>
+</tr>
+</table>
 
 ## ⭐ Featured projects
 
@@ -38,13 +47,13 @@
 
 <a href="https://roamora-two.vercel.app"><img src="https://kavinda-wijesinghe.vercel.app/images/roamora.png" alt="Roamora" width="100%"></a>
 
-### 🧭 Roamora
+### 🧭 Roamora &nbsp;![New](https://img.shields.io/badge/NEW-a21caf?style=flat-square)
 `Next.js` `TypeScript` `Gemini AI` `Supabase` `Vercel`
 
-AI travel companion: pick a destination and dates, and get a day-by-day plan with local food for every meal, festivals and hidden gems.
+AI travel guide: pick a destination and dates, and get a day-by-day plan with local food for every meal, festivals and hidden gems.
 
-- 🎉 Festivals and holidays for the town you visit, from Notting Hill Carnival to Vesak
-- 🍽️ Breakfast, lunch and dinner at real local places, never invented ones
+- 🎉 Festivals and holidays for the town you visit
+- 🍽️ Breakfast, lunch and dinner at real local places
 - 📷 Sign and menu scanner, plus a fast streaming AI chat
 - 🔐 Email sign-in and saved places on any device
 
@@ -127,7 +136,7 @@ Convert, merge and understand documents. Conversions run in the browser, so file
 
 <a href="https://layernine.layerninetech.workers.dev/"><img src="https://kavinda-wijesinghe.vercel.app/images/layernine.webp" alt="LayerNine website" width="100%"></a>
 
-### 🌐 LayerNine Website & Admin Dashboard
+### 🌐 LayerNine Website & Admin
 `React` `TypeScript` `Cloudflare D1` `Drizzle ORM`
 
 A company website where clients describe their projects, with an admin dashboard for the team.
@@ -157,7 +166,17 @@ Helps people plan affordable homes from their plot size, budget and rooms.
 **[▶ View source](https://github.com/KavindaWije/buildhope-ai)**
 
 </td>
-<td width="50%"></td>
+<td width="50%" valign="middle" align="center">
+
+### 🚀 Want to see more?
+
+Every project, with screenshots<br>and the story behind it.
+
+<br>
+
+[![Open my portfolio](https://img.shields.io/badge/Open_my_portfolio_→-4F46E5?style=for-the-badge)](https://kavinda-wijesinghe.vercel.app/)
+
+</td>
 </tr>
 </table>
 
@@ -173,55 +192,44 @@ Helps people plan affordable homes from their plot size, budget and rooms.
 
 ## 🧰 Tech stack
 
-**Languages**
+<div align="center">
 
-![Languages](https://skillicons.dev/icons?i=js,ts,python,java,php,dart,c,cpp,swift&perline=12)
+**Languages**<br>
+<img src="https://skillicons.dev/icons?i=js,ts,python,java,php,dart,c,cpp,swift&perline=9" alt="Languages" />
 
-**Web and mobile**
+**Frontend and mobile**<br>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,bootstrap,vite,flutter,androidstudio&perline=9" alt="Frontend and mobile" />
 
-![Web and mobile](https://skillicons.dev/icons?i=react,nextjs,flutter,html,css,tailwind,bootstrap,vite,androidstudio&perline=12)
+**Backend and databases**<br>
+<img src="https://skillicons.dev/icons?i=nodejs,express,spring,fastapi,mysql,postgres,mongodb,sqlite&perline=9" alt="Backend and databases" />
 
-React Native · React Router
+**Cloud and tools**<br>
+<img src="https://skillicons.dev/icons?i=cloudflare,workers,vercel,git,github,linux,figma,postman,vscode&perline=9" alt="Cloud and tools" />
 
-**Backend and APIs**
+<sub>Also: Google Gemini API · React Native · Supabase · Turso · Cloudflare D1 · Drizzle ORM · SQL Server · SAP HANA · REST APIs · OAuth 2.0 · Phaser · Unity · testing (functional, UI, regression)</sub>
 
-![Backend and APIs](https://skillicons.dev/icons?i=nodejs,express,spring,fastapi,maven&perline=12)
-
-REST APIs · OAuth 2.0
-
-**AI**
-
-![AI](https://skillicons.dev/icons?i=gemini&perline=12)
-
-Google Gemini API · LLM API integration · AI chatbots · Image recognition
-
-**Databases**
-
-![Databases](https://skillicons.dev/icons?i=mysql,mongodb,postgres,sqlite&perline=12)
-
-SQL Server · SAP HANA · Turso (libSQL) · Cloudflare D1 · Drizzle ORM
-
-**Cloud and tools**
-
-![Cloud and tools](https://skillicons.dev/icons?i=cloudflare,workers,vercel,git,github,linux,figma,postman,vscode,vagrant,unity&perline=12)
-
-Phaser · GTK
-
-**Testing**
-
-Functional and UI testing · Regression testing · Cross-device debugging
+</div>
 
 ## 📊 GitHub activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=KavindaWije&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true" alt="GitHub stats" height="165">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KavindaWije&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165">
+<img src="https://github-readme-stats.vercel.app/api?username=KavindaWije&show_icons=true&hide_border=true&hide_rank=true&bg_color=0d1117&title_color=5eead4&icon_color=a78bfa&text_color=c9d1d9&ring_color=a21caf&disable_animations=true" alt="GitHub stats" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KavindaWije&layout=compact&hide_border=true&bg_color=0d1117&title_color=5eead4&text_color=c9d1d9&disable_animations=true" alt="Top languages" height="170" />
 
-![GitHub streak](https://streak-stats.demolab.com?user=KavindaWije&theme=tokyonight&hide_border=true&timezone=Asia/Colombo)
+<img src="https://streak-stats.demolab.com?user=KavindaWije&hide_border=true&background=0d1117&ring=a21caf&fire=5eead4&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=5eead4&sideLabels=c9d1d9&dates=8b949e&stroke=30363d&timezone=Asia/Colombo&disable_animations=true" alt="GitHub streak" />
 
 </div>
 
-## 🤝 Work with me
+## 🤝 Let's work together
 
-Have a project in mind? [Tell us about it on the LayerNine website](https://layernine.layerninetech.workers.dev/#project).
+<div align="center">
+
+Have a project in mind? I'd love to hear about it.
+
+[![Start a project](https://img.shields.io/badge/Start_a_project_with_LayerNine-0D9488?style=for-the-badge)](https://layernine.layerninetech.workers.dev/#project)
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kavinda-wijesinghe-13b428207)
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a21caf,50:4f46e5,100:0d9488&height=120&section=footer" width="100%" alt="" />
