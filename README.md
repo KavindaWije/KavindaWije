@@ -135,8 +135,8 @@ Helps people plan affordable homes from their plot size, budget and room require
 |---|---|---|
 | [Time Traveler](https://github.com/KavindaWije/time-traveler) | Answers questions about a git repository and verifies every claim against its real history | Python, LLM tool use |
 | [Company Website and Admin](https://layernine.layerninetech.workers.dev/) | Client enquiry website with an admin inbox and Word project briefs | React, TypeScript, Cloudflare D1, Drizzle ORM |
-| [Music Class Management](https://github.com/KavindaWije/MERN--STACK-Music-class-Management-System) | Records management with sign-in and role-based permissions | MongoDB, Express, React, Node.js |
-| [Natural Disaster System](https://github.com/KavindaWije/MERN-STACK-Natural-Disaster-System) | Disaster updates, alerts and interactive maps | MongoDB, Express, React, Node.js |
+| [Music Class Management](https://github.com/KavindaWije/MERN--STACK-Music-class-Management-System) | Manages students, instructors, schedules and materials | React, Spring Boot, MySQL |
+| [Natural Disaster System](https://github.com/KavindaWije/MERN-STACK-Natural-Disaster-System) | Disaster updates, alerts and resources | React, Spring Boot, MySQL |
 | [E-Commerce Website](https://github.com/KavindaWije/E-Commerce-Website-with-Admin-Panel) | Online store with an admin panel for products, orders and users | PHP, MySQL |
 | [Shark Survival: Banana Rescue](https://github.com/KavindaWije/Shark-Survival-Banana-Rescue) | Browser game with a puzzle API, authentication and a leaderboard | Phaser, Node.js, Express, SQLite |
 | [BabyPlate](https://github.com/KavindaWije/babyplate-app) | Month-by-month baby feeding guide website | JavaScript |
