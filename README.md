@@ -1,45 +1,30 @@
-<!-- Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d9488,50:4f46e5,100:a21caf&height=220&section=header&text=Kavinda%20Wijesinghe&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Software%20Developer%20%C2%B7%20Co-founder%20of%20LayerNine%20Technologies&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Kavinda Wijesinghe" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e3a8a&height=170&text=Kavinda%20Wijesinghe&fontSize=50&fontColor=ffffff&fontAlignY=42&desc=Full%20Stack%20Software%20Developer&descSize=20&descAlignY=70" width="100%" alt="Kavinda Wijesinghe, Full Stack Software Developer" />
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=5EEAD4&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Kavinda+%F0%9F%91%8B;I+build+AI-powered+products;Web%2C+mobile+and+business+systems;Latest%3A+Roamora+%E2%80%94+an+AI+travel+guide+%E2%9C%88%EF%B8%8F)](https://kavinda-wijesinghe.vercel.app/)
+**React.js · Next.js · TypeScript · Java · Spring Boot · Node.js · Flutter**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-14B8A6?style=for-the-badge&logo=vercel&logoColor=white)](https://kavinda-wijesinghe.vercel.app/)
-[![LayerNine](https://img.shields.io/badge/LayerNine-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://layernine.layerninetech.workers.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kavinda-wijesinghe-13b428207)
-[![Email](https://img.shields.io/badge/Email-A21CAF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kavindawijesinghe02@gmail.com)
-
-![Profile views](https://komarev.com/ghpvc/?username=KavindaWije&label=Profile%20views&color=4f46e5&style=flat-square)
-![Followers](https://img.shields.io/github/followers/KavindaWije?label=Followers&style=flat-square&color=0d9488)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1E3A8A?style=for-the-badge&logo=vercel&logoColor=white)](https://kavinda-wijesinghe.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kavinda-wijesinghe-13b428207) [![Email](https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kavindawijesinghe02@gmail.com)
 
 </div>
 
-## 🙋 About me
+## About
 
-```ts
-const kavinda = {
-  role:       "Software Developer & Co-founder @ LayerNine Technologies",
-  building:   "Websites, business systems and AI products for clients",
-  latest:     "Roamora — an AI travel guide (Next.js · Gemini · Supabase)",
-  loves:      ["Turning AI into useful tools", "Clean, fast UIs", "Shipping real products"],
-  askMeAbout: ["React", "Next.js", "Flutter", "Node.js", "AI API integration"],
-  workStyle:  "Full stack — frontend, backend, databases, cloud and testing",
-};
-```
+Full Stack Software Developer with nearly three years of experience in software development and enterprise IT. I build web and mobile applications end to end, from responsive React and Next.js interfaces to REST APIs, databases and cloud deployment, and I have shipped several AI-powered applications using the Google Gemini API and other large language models.
 
-## 💼 What I do
+I currently work as an Infrastructure Analyst at HCLTech, supporting SAP projects through ERP issue investigation and SAP HANA database upgrades and migrations on Linux. I care about reliable software, and I treat automated testing with Vitest, Playwright and GitHub Actions as part of building every feature.
 
-<table>
-<tr>
-<td align="center" width="25%"><h3>🌐</h3><b>Web</b><br><sub>Business websites and web apps</sub></td>
-<td align="center" width="25%"><h3>📱</h3><b>Mobile</b><br><sub>Android, iOS and React Native apps</sub></td>
-<td align="center" width="25%"><h3>🧾</h3><b>Business systems</b><br><sub>POS and ERP systems</sub></td>
-<td align="center" width="25%"><h3>🤖</h3><b>AI</b><br><sub>Chatbots and AI-powered platforms</sub></td>
-</tr>
-</table>
+## Experience
 
-## ⭐ Featured projects
+| Role | Company | Period |
+|---|---|---|
+| Full Stack Developer, Co-founder | LayerNine Technologies, Sri Lanka | Dec 2026 – Present |
+| Infrastructure Analyst | HCLTech, Sri Lanka | Sep 2025 – Present |
+| Software Development Intern | Wijaya Newspapers Ltd, Sri Lanka | Feb 2024 – Sep 2025 |
+
+At Wijaya Newspapers I developed Flutter features for the **Daily Mirror** and **LankaDeepa** mobile apps, integrating REST APIs for live news content and working with designers, backend developers and QA engineers in an Agile team.
+
+## Featured projects
 
 <table>
 <tr>
@@ -47,70 +32,66 @@ const kavinda = {
 
 <a href="https://roamora-two.vercel.app"><img src="https://kavinda-wijesinghe.vercel.app/images/roamora.png" alt="Roamora" width="100%"></a>
 
-### 🧭 Roamora &nbsp;![New](https://img.shields.io/badge/NEW-a21caf?style=flat-square)
-`Next.js` `TypeScript` `Gemini AI` `Supabase` `Vercel`
+### Roamora: AI travel planner
+`Next.js` `TypeScript` `Gemini API` `Supabase` `Vitest` `Playwright`
 
-AI travel guide: pick a destination and dates, and get a day-by-day plan with local food for every meal, festivals and hidden gems.
+Day-by-day travel plans with local festivals, weather, currency conversion and a streaming AI chat assistant.
 
-- 🎉 Festivals and holidays for the town you visit
-- 🍽️ Breakfast, lunch and dinner at real local places
-- 📷 Sign and menu scanner, plus a fast streaming AI chat
-- 🔐 Email sign-in and saved places on any device
+- Supabase sign-in and saved places across devices
+- 90 Vitest unit and API tests plus Playwright end-to-end tests in Chrome, Safari and Firefox
+- Tests run by GitHub Actions on every push
 
-**[▶ Live demo](https://roamora-two.vercel.app)**
+**[Live demo](https://roamora-two.vercel.app)**
 
 </td>
 <td width="50%" valign="top">
 
 <a href="https://cooklens-six.vercel.app"><img src="https://kavinda-wijesinghe.vercel.app/images/cooklens.png" alt="CookLens" width="100%"></a>
 
-### 🍳 CookLens
-`Next.js` `TypeScript` `Gemini AI` `Turso` `Vercel`
+### CookLens: AI recipes and calories
+`Next.js` `TypeScript` `Gemini API` `Turso` `Vercel`
 
-AI recipe app: type your ingredients or snap a photo, and get recipes in seconds with calories and macros from USDA data.
+Recipes from typed ingredients or a photo, with calories and macros calculated from USDA nutrition data.
 
-- 📸 Photo detection with Gemini vision, even for spices
-- ⚡ Recipes stream in one by one
-- 🔥 Edit grams and calories update instantly
-- 🔐 Google sign-in (OAuth 2.0 with PKCE) and saved recipes
+- Gemini vision detects ingredients from up to 6 photos
+- Recipes stream in as JSON lines, validated on the server
+- Google sign-in built from scratch with OAuth 2.0 and PKCE
 
-**[▶ Live demo](https://cooklens-six.vercel.app)**
+**[Live demo](https://cooklens-six.vercel.app)** · **[Source](https://github.com/KavindaWije/cooklens)**
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://layernine.layerninetech.workers.dev/products/nyla/demo"><img src="https://kavinda-wijesinghe.vercel.app/images/nyla.png" alt="Nyla AI Chatbot" width="100%"></a>
+<a href="https://layernine.layerninetech.workers.dev/products/nyla/demo"><img src="https://kavinda-wijesinghe.vercel.app/images/nyla.png" alt="Nyla AI assistant" width="100%"></a>
 
-### 💬 Nyla AI Chatbot
-`JavaScript` `Cloudflare Workers` `AI`
+### Nyla: AI assistant for business websites
+`JavaScript` `Cloudflare Workers` `LLM APIs`
 
-A white-label chat assistant for business websites, built at LayerNine.
+A white-label chat assistant that answers customer questions only from each business's own information.
 
-- 📚 Answers only from each business's own information
-- 🎨 Name, tone and colours set per customer
-- 🔌 Added to any website with one line of code
-- ☁️ Runs on Cloudflare Workers with model fallback
+- Keyword retrieval (BM25) with strict grounding rules
+- Automatic fallback between AI models on rate limits
+- Added to any website with one line of code
 
-**[▶ Live demo](https://layernine.layerninetech.workers.dev/products/nyla/demo)**
+**[Live demo](https://layernine.layerninetech.workers.dev/products/nyla/demo)**
 
 </td>
 <td width="50%" valign="top">
 
 <a href="https://kavinda-wijesinghe.vercel.app/#ninepos"><img src="https://kavinda-wijesinghe.vercel.app/images/ninepos.png" alt="NinePOS" width="100%"></a>
 
-### 🧾 NinePOS
-`React` `TypeScript` `Vite`
+### NinePOS: point of sale system
+`React` `TypeScript` `Vite` `Cloudflare Workers`
 
-A point of sale system that can be customised for each business, built at LayerNine.
+A configurable point of sale system for retail, grocery, restaurant and service businesses.
 
-- 🛒 Barcode or search, discounts, held bills and receipts
-- 📦 Stock, purchasing, customers, day end and reports
-- 📴 Keeps selling offline
-- 🎨 Business type, features and brand colour can be changed
+- Sales, returns, stock with expiry dates, customers and purchasing
+- Day-end cash reconciliation and sales reports
+- Role-based access and offline selling
 
-**[▶ See it in my portfolio](https://kavinda-wijesinghe.vercel.app/#ninepos)**
+**[View in portfolio](https://kavinda-wijesinghe.vercel.app/#ninepos)**
 
 </td>
 </tr>
@@ -119,117 +100,87 @@ A point of sale system that can be customised for each business, built at LayerN
 
 <a href="https://kavinda-wijesinghe.vercel.app/#docs"><img src="https://kavinda-wijesinghe.vercel.app/images/docs.png" alt="LayerNine Docs" width="100%"></a>
 
-### 📄 LayerNine Docs
-`JavaScript` `Cloudflare Workers` `AI`
+### LayerNine Docs: document assistant
+`JavaScript` `Cloudflare Workers` `LLM APIs`
 
-Convert, merge and understand documents. Conversions run in the browser, so files are never uploaded.
+Converts, merges and extracts documents inside the browser, so files are never uploaded.
 
-- 🔄 PDF, Word, text, Markdown, HTML and images
-- ✂️ Merge PDFs and extract pages
-- 🤖 AI summaries, translation and questions about a document
-- 🔒 Only the document text is sent to the AI
+- PDF, Word, text, Markdown, HTML and images
+- AI summaries, translation and questions about a document
 
-**[▶ See it in my portfolio](https://kavinda-wijesinghe.vercel.app/#docs)**
+**[View in portfolio](https://kavinda-wijesinghe.vercel.app/#docs)**
 
 </td>
-<td width="50%" valign="top">
-
-<a href="https://layernine.layerninetech.workers.dev/"><img src="https://kavinda-wijesinghe.vercel.app/images/layernine.webp" alt="LayerNine website" width="100%"></a>
-
-### 🌐 LayerNine Website & Admin
-`React` `TypeScript` `Cloudflare D1` `Drizzle ORM`
-
-A company website where clients describe their projects, with an admin dashboard for the team.
-
-- 📝 Guided form for requirements, timelines and budgets
-- 📥 Admin inbox with project briefs as Word documents
-- 🗄️ Enquiries stored in D1 and linked to customers by email
-
-**[▶ Visit the website](https://layernine.layerninetech.workers.dev/)**
-
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/KavindaWije/buildhope-ai"><img src="https://kavinda-wijesinghe.vercel.app/images/buildhope.png" alt="BuildHope AI" width="100%"></a>
 
-### 🏠 BuildHope AI
+### BuildHope AI: housing design assistant
 `React` `FastAPI` `PostgreSQL`
 
-Helps people plan affordable homes from their plot size, budget and rooms.
+Helps people plan affordable homes from their plot size, budget and room requirements.
 
-- 📐 Enter plot dimensions, budget, rooms and style
-- 🗺️ Get a preliminary single-storey floor plan layout
-- 💾 Projects saved with FastAPI and PostgreSQL
+- Generates a preliminary single-storey floor plan layout
+- Projects stored through a FastAPI and PostgreSQL backend
 
-**[▶ View source](https://github.com/KavindaWije/buildhope-ai)**
-
-</td>
-<td width="50%" valign="middle" align="center">
-
-### 🚀 Want to see more?
-
-Every project, with screenshots<br>and the story behind it.
-
-<br>
-
-[![Open my portfolio](https://img.shields.io/badge/Open_my_portfolio_→-4F46E5?style=for-the-badge)](https://kavinda-wijesinghe.vercel.app/)
+**[Source](https://github.com/KavindaWije/buildhope-ai)**
 
 </td>
 </tr>
 </table>
 
-## 📂 More projects
+## More projects
 
-| Project | What it does | Stack |
+| Project | Description | Stack |
 |---|---|---|
-| [Natural Disaster System](https://github.com/KavindaWije/MERN-STACK-Natural-Disaster-System) | Real-time disaster updates, alerts and interactive maps | MERN |
-| [Music Class Management](https://github.com/KavindaWije/MERN--STACK-Music-class-Management-System) | Manages students, instructors, schedules and materials | MERN |
+| [Time Traveler](https://github.com/KavindaWije/time-traveler) | Answers questions about a git repository and verifies every claim against its real history | Python, LLM tool use |
+| [Company Website and Admin](https://layernine.layerninetech.workers.dev/) | Client enquiry website with an admin inbox and Word project briefs | React, TypeScript, Cloudflare D1, Drizzle ORM |
+| [Music Class Management](https://github.com/KavindaWije/MERN--STACK-Music-class-Management-System) | Records management with sign-in and role-based permissions | MongoDB, Express, React, Node.js |
+| [Natural Disaster System](https://github.com/KavindaWije/MERN-STACK-Natural-Disaster-System) | Disaster updates, alerts and interactive maps | MongoDB, Express, React, Node.js |
 | [E-Commerce Website](https://github.com/KavindaWije/E-Commerce-Website-with-Admin-Panel) | Online store with an admin panel for products, orders and users | PHP, MySQL |
-| [Shark Survival: Banana Rescue](https://github.com/KavindaWije/Shark-Survival-Banana-Rescue) | Browser game with a puzzle API, login and a leaderboard | JavaScript |
-| [Student Management System](https://github.com/KavindaWije/Student-Management-System) | Student enrolment, progress and communication | HTML, CSS, JavaScript |
+| [Shark Survival: Banana Rescue](https://github.com/KavindaWije/Shark-Survival-Banana-Rescue) | Browser game with a puzzle API, authentication and a leaderboard | Phaser, Node.js, Express, SQLite |
+| [BabyPlate](https://github.com/KavindaWije/babyplate-app) | Month-by-month baby feeding guide website | JavaScript |
 
-## 🧰 Tech stack
+## Tech stack
 
 <div align="center">
 
 **Languages**<br>
-<img src="https://skillicons.dev/icons?i=js,ts,python,java,php,dart,c,cpp,swift&perline=9" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=java,ts,js,python,dart,php&perline=10" alt="Java, TypeScript, JavaScript, Python, Dart, PHP" />
 
 **Frontend and mobile**<br>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,bootstrap,vite,flutter,androidstudio&perline=9" alt="Frontend and mobile" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap,vite,flutter&perline=10" alt="React, Next.js, HTML, CSS, Tailwind CSS, Bootstrap, Vite, Flutter" />
 
 **Backend and databases**<br>
-<img src="https://skillicons.dev/icons?i=nodejs,express,spring,fastapi,mysql,postgres,mongodb,sqlite&perline=9" alt="Backend and databases" />
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express,fastapi,mysql,postgres,mongodb,sqlite,supabase&perline=10" alt="Spring Boot, Node.js, Express, FastAPI, MySQL, PostgreSQL, MongoDB, SQLite, Supabase" />
 
-**Cloud and tools**<br>
-<img src="https://skillicons.dev/icons?i=cloudflare,workers,vercel,git,github,linux,figma,postman,vscode&perline=9" alt="Cloud and tools" />
+**Cloud, testing and tools**<br>
+<img src="https://skillicons.dev/icons?i=cloudflare,workers,vercel,azure,githubactions,git,github,linux,figma&perline=10" alt="Cloudflare, Cloudflare Workers, Vercel, Azure, GitHub Actions, Git, GitHub, Linux, Figma" />
 
-<sub>Also: Google Gemini API · React Native · Supabase · Turso · Cloudflare D1 · Drizzle ORM · SQL Server · SAP HANA · REST APIs · OAuth 2.0 · Phaser · Unity · testing (functional, UI, regression)</sub>
+<sub>Also: Google Gemini API · LLM integration · REST APIs · OAuth 2.0 · Turso · Cloudflare D1 · Drizzle ORM · SAP HANA · Vitest · Playwright · Agile</sub>
 
 </div>
 
-## 📊 GitHub activity
+## GitHub activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=KavindaWije&show_icons=true&hide_border=true&hide_rank=true&bg_color=0d1117&title_color=5eead4&icon_color=a78bfa&text_color=c9d1d9&ring_color=a21caf&disable_animations=true" alt="GitHub stats" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KavindaWije&layout=compact&hide_border=true&bg_color=0d1117&title_color=5eead4&text_color=c9d1d9&disable_animations=true" alt="Top languages" height="170" />
-
-<img src="https://streak-stats.demolab.com?user=KavindaWije&hide_border=true&background=0d1117&ring=a21caf&fire=5eead4&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=5eead4&sideLabels=c9d1d9&dates=8b949e&stroke=30363d&timezone=Asia/Colombo&disable_animations=true" alt="GitHub streak" />
+<img src="https://github-readme-stats.vercel.app/api?username=KavindaWije&show_icons=true&hide_border=true&hide_rank=true&bg_color=0d1117&title_color=93c5fd&icon_color=60a5fa&text_color=c9d1d9&disable_animations=true" alt="GitHub stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KavindaWije&layout=compact&hide_border=true&bg_color=0d1117&title_color=93c5fd&text_color=c9d1d9&disable_animations=true" alt="Top languages" height="165" />
 
 </div>
 
-## 🤝 Let's work together
+## Education
+
+- **BSc (Hons) Software Engineering**, University of Bedfordshire, 2025 – Present
+- **Higher Diploma in Computer Science and Software Engineering**, SLIIT City Uni, 2022 – 2024
+
+## Contact
 
 <div align="center">
 
-Have a project in mind? I'd love to hear about it.
+Open to Full Stack and Software Developer opportunities. The best way to reach me is through LinkedIn or email.
 
-[![Start a project](https://img.shields.io/badge/Start_a_project_with_LayerNine-0D9488?style=for-the-badge)](https://layernine.layerninetech.workers.dev/#project)
-[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kavinda-wijesinghe-13b428207)
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kavinda-wijesinghe-13b428207) [![View portfolio](https://img.shields.io/badge/View_portfolio-1E3A8A?style=for-the-badge&logo=vercel&logoColor=white)](https://kavinda-wijesinghe.vercel.app/)
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a21caf,50:4f46e5,100:0d9488&height=120&section=footer" width="100%" alt="" />
